@@ -501,3 +501,10 @@ mac-cleaner-cli can be deployed across multiple availability zones for fault tol
 
 ### Cost
 Estimated 2.5x single-zone cost. Worth it for >99.95% uptime target.
+
+
+## Contributors
+Huge thanks to everyone who contributed code, docs or ideas!
+[![Contributors](https://contrib.rocks/image?repo=Felixucove/mac-cleaner-cli)](https://github.com/Felixucove/mac-cleaner-cli/graphs/contributors)
+## License
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
