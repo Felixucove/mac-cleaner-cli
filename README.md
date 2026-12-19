@@ -508,3 +508,12 @@ Huge thanks to everyone who contributed code, docs or ideas!
 [![Contributors](https://contrib.rocks/image?repo=Felixucove/mac-cleaner-cli)](https://github.com/Felixucove/mac-cleaner-cli/graphs/contributors)
 ## License
 [![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+
+## 💡 Notes
+For research & learning only. Model outputs are not guaranteed correct.
+## 🤝 Contributing
+PRs for prompt optimization and bug fixes are welcome.
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
